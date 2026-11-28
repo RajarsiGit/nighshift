@@ -1,0 +1,16 @@
+{
+  "receiver": "nightshift",
+  "status": "firing",
+  "title": "[FIRING:1] CheckoutHighErrorRate",
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {"alertname": "CheckoutHighErrorRate", "service": "checkout", "severity": "critical", "env": "prod"},
+      "annotations": {"summary": "checkout 5xx rate above 5%", "description": "5xx ratio is 11% over the last 5m"},
+      "startsAt": "2026-11-28T10:15:00Z",
+      "generatorURL": "https://grafana.example.com/alerting/grafana/abc123/view",
+      "fingerprint": "5f1c2a9b7e3d4c10",
+      "valueString": "[ var='A' value=0.11 ]"
+    }
+  ]
+}

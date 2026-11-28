@@ -1,0 +1,5 @@
+{
+  "Type": "Notification",
+  "Subject": "ALARM: \"checkout-5xx\" in US East (N. Virginia)",
+  "Message": "{\"AlarmName\":\"checkout-5xx\",\"AlarmDescription\":\"ALB 5xx for checkout\",\"AlarmArn\":\"arn:aws:cloudwatch:us-east-1:123456789012:alarm:checkout-5xx\",\"NewStateValue\":\"ALARM\",\"NewStateReason\":\"Threshold Crossed: 1 datapoint [57.0] was greater than the threshold (20.0).\",\"StateChangeTime\":\"2026-11-28T10:15:00.000+0000\",\"Region\":\"US East (N. Virginia)\",\"Trigger\":{\"MetricName\":\"HTTPCode_Target_5XX_Count\",\"Namespace\":\"AWS/ApplicationELB\",\"Statistic\":\"SUM\",\"Period\":60,\"Dimensions\":[{\"name\":\"LoadBalancer\",\"value\":\"app/checkout-alb/50dc6c495c0c9188\"}]}}"
+}

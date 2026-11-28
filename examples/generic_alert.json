@@ -1,0 +1,8 @@
+{
+  "title": "checkout: 5xx rate above 5%",
+  "service": "checkout",
+  "severity": "critical",
+  "description": "HTTP 5xx ratio for checkout has been above 5% for 5 minutes.",
+  "started_at": "2026-11-28T10:15:00Z",
+  "labels": {"env": "prod", "team": "payments"}
+}
